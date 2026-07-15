@@ -1,0 +1,81 @@
+.bg {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.bg .buttonDiv {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.bg .scrollBtn {
+    width: 150px;
+}
+
+.bg .buttonText {
+    position: absolute;
+    left: 40%;
+    cursor: pointer;
+}
+
+.loginClose, .signUpClose {
+    position: absolute;
+    top: 23.5%;
+    left: 67.5%;
+    z-index: 10;
+    background: none;
+    border: none;
+}
+
+.entryForm {
+    width: 200px;
+    height: 200px;
+    background: #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.closeBtn {
+    cursor: pointer;
+    border: none;
+    background: none;
+    position: absolute;
+    left: 90%;
+    top: 5%;
+}
+
+h3 {
+    position: absolute;
+    top: 4%;
+
+}
+
+.btn {
+    width: 80px;
+    cursor: pointer;
+}
+
+.btnGroup {
+    display: flex;
+    gap: .5rem;
+    margin-bottom: 4rem;
+}
+
+.welcomeImg {
+    width: 100px;
+    position: absolute;
+    top: 50%;
+}
+
+.loginClose, .signUpClose {
+    cursor: pointer;
+}
